@@ -3,14 +3,16 @@
 <!--
 **waghmarepranav46-lang/waghmarepranav46-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ ## HI AM PRANAV WAGHMRE ##
+🎓 IT ENGINEERING STUDENT IN GOVERNMENT POLYTECHNIC AMBAD.
+🚀 INTRESTED IN WEB DEVELOPMENT AND TECHNOLOGY👨‍💻.
+📍 PATHARDI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ### CONNECT WITH ME...🌐
+📸 INSTAGRAM:https://www.instagram.com/pranav_waghmare_07?igsh=MWl4anpjb25xYzhxOQ==.
+📷 GITHUB: https://github.com/waghmarepranav46-lang.
+ 
+ ### FUN FACT ##
+ I LOVE A LEARNING NEW TECH AND BUILDING SIMPLE WEBSITE😊.
+
+ update profile README
